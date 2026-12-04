@@ -44,7 +44,6 @@ int main() {
   std::size_t currentChar{0};
 
   for (const auto &e : inputs) {
-    int count{0};
     int distance{6};
     while (validPattern[currentChar] != e.first) {
       ++currentChar;
